@@ -5021,6 +5021,8 @@ dependencies = [
  "librobstride",
  "roplat",
  "roplat_behavior",
+ "roplat_description",
+ "roplat_kinematics",
  "roplat_trajectory",
  "tokio",
 ]
